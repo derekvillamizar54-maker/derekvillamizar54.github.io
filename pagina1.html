@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Army Lynwood Macros</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #121212;
+      color: #eee;
+      margin: 0;
+      padding: 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    header {
+      margin: 30px 0 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-weight: 900;
+      font-size: 2.5rem;
+      letter-spacing: 0.1em;
+      color: #00ff99;
+      margin: 0;
+      text-transform: uppercase;
+    }
+    main {
+      width: 100%;
+      max-width: 960px;
+    }
+    section.macros {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    article.macro {
+      background: #1e1e1e;
+      border-radius: 8px;
+      padding: 15px 20px;
+      width: 100%;
+      max-width: 300px;
+      box-shadow: 0 0 10px #00ff99aa;
+      display: flex;
+      flex-direction: column;
+    }
+    article.macro h2 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+      color: #00ff99;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    pre {
+      background: #121212;
+      border: 1px solid #00ff99;
+      border-radius: 5px;
+      padding: 12px;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 0.9rem;
+      color: #00ff99;
+      white-space: pre-wrap;
+      word-break: break-word;
+      flex-grow: 1;
+      margin-bottom: 15px;
+      user-select: text;
+      min-height: 80px;
+    }
+    button.copy-btn {
+      background-color: #00ff99;
+      border: none;
+      color: #121212;
+      font-weight: 700;
+      padding: 8px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      user-select: none;
+    }
+    button.copy-btn:hover {
+      background-color: #00cc77;
+    }
+    button.copy-btn:active {
+      background-color: #009955;
+    }
+    footer {
+      margin-top: 40px;
+      padding: 20px 0;
+      font-size: 0.9rem;
+      color: #555;
+      text-align: center;
+      width: 100%;
+      max-width: 960px;
+      border-top: 1px solid #333;
+    }
+    .copy-message {
+      color: #00ff99;
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-top: 5px;
+      height: 18px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .copy-message.visible {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Army Lynwood Macros</h1>
+  </header>
+
+  <main>
+    <section class="macros" id="macros-container">
+      <!-- Aquí se insertarán los 41 macros -->
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Army Lynwood Macros - Todos los derechos reservados
+  </footer>
+
+  <script>
+    // Ejemplo de 41 macros, puedes personalizar los textos aquí
+    const macros = [
+      "ARMADA MILITAR [NOMBRE] (RANGO ACTUAL) MI MAXIMO RESPETO SR(A)!!\"",
+      "/do TASER TASER TASER!! ¡Te he taserizado para tomar el control de la situación.",
+      "/do Saca el arma y dispara al miembro de la banda/intruso para protegerme a mí y a los soldados!!\"",
+      "/me 10-4 ",
+      "/flobby (rango) entrada",
+      "/flobby (rango) salida",
+      "/freg 10-4 ",
+      "/flobby 10-4",
+      "/me Hola señor/a, mi nombre es (name)_ del Ejército WCSA. Esta es un área restringida, ¿En qué puedo ayudarle?",
+      "/me Le dice a la banda/civil… “¡FUERA DEL CONCRETO!” ¡o se usará el Taser!!!",
+      "/me Por favor estacione su vehículo en la hierba/tierra, apáguelo y salga sin armas en las manos!!",
+      "/me Para unirse al EJÉRCITO WCSA: Ser nivel 6, tener 18 años o más, micrófono funcional, su nombre de RP debe coincidir con el de Discord , debe hablar Español. Saberse el reglamento RP13 - RP14. 23:00h del servidor de lunes a viernes",
+      "/do SI NO NECESITA NINGÚN TIPO DE INFORMACIÓN, RETIRESE. SE ENCUENTRA EN UNA ZONA RESTRINGIDA. SI HACE CASO OMISO SERÁ ABATIDO!!!.",
+      "/do Estamos autorizados a emplear fuerza letal si no cumplen.",
+      "/do SE LE HA PROPORCIONADO LA INFORMACIÓN. ESTA ES UN ÁREA RESTRINGIDA. ¡TIENE 5 SEGUNDOS PARA MARCHARSE!!!",
+      "/me 5!",
+      "/me 4!",
+      "/me 3!",
+      "/me 2!",
+      "/me 1!",
+      "/do ¡0!¡disparos al intruso!",
+      "/do ¡ENCIENDE LA CÁMARA CORPORAL!!",
+      "/do ¡APAGA LA CÁMARA CORPORAL!!",
+      "/do ¡BALA PERDIDA!",
+      "/flobby AP — Seguro y protegido",
+      "/flobby ZN — Seguro y Protegido",
+      "/flobby  TUNEL— Seguro y protegido",
+      "/flobby ZS — Seguro y protegido",
+      "/flobby CAMPO DE ENTRENAMIENTO — Seguro y protegido",
+      "/flobby Mitad — Seguro y protegido",
+      "/flobby ¡INTRUSO desde ZS, se dirige a mid!!!",
+      "/flobby ¡INTRUSO desde AP, se dirige a mid!!!",
+      "/flobby ¡INTRUSO desde ZN, se dirige a mid!!!",
+      "/flobby ¡INTRUSO desde TUNEL, se dirige a mid!!!",
+      "/flobby ¡INTRUSO EN SEDE CENTRAL!",
+      "/flobby ¡INTRUSO EN RT!",
+      "/flobby En misión de negocios con el General/coronel.",
+      "/flobby De regreso de la misión de negocio con el General/coronel",
+      "/flobby SOLICITÓ PERMISO PARA SACAR VEHÍCULO PARA LA MISIÓN DIARIA.",
+      "/flobby SOLICITÓ PERMISO PARA HACER VIGILIA.",
+      "/flobby VIGILIA FINALIZADA",
+    ];
+
+    const container = document.getElementById('macros-container');
+
+    macros.forEach((macroText, index) => {
+      const macroId = `macro${index + 1}`;
+      const msgId = `msg-${macroId}`;
+
+      const article = document.createElement('article');
+      article.className = 'macro';
+
+      article.innerHTML = `
+        <h2>Macro ${index + 1}</h2>
+        <pre id="${macroId}">${macroText}</pre>
+        <button class="copy-btn" data-target="${macroId}">Copiar Macro ${index + 1}</button>
+        <div class="copy-message" id="${msgId}"></div>
+      `;
+
+      container.appendChild(article);
+    });
+
+    // Función para copiar texto al portapapeles y mostrar mensaje
+    document.addEventListener('click', e => {
+      if (e.target.classList.contains('copy-btn')) {
+        const targetId = e.target.getAttribute('data-target');
+        const pre = document.getElementById(targetId);
+        if (!pre) return;
+
+        const text = pre.innerText;
+
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(text).then(() => {
+            showMessage(targetId, '¡Copiado al portapapeles!');
+          }).catch(() => {
+            fallbackCopy(text, targetId);
+          });
+        } else {
+          fallbackCopy(text, targetId);
+        }
+      }
+    });
+
+    function fallbackCopy(text, targetId) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        const successful = document.execCommand('copy');
+        if (successful) {
+          showMessage(targetId, '¡Copiado al portapapeles!');
+        } else {
+          alert('No se pudo copiar el texto. Por favor, cópialo manualmente.');
+        }
+      } catch (err) {
+        alert('Error al copiar el texto: ' + err);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function showMessage(targetId, message) {
+      const msgDiv = document.getElementById('msg-' + targetId);
+      if (!msgDiv) return;
+      msgDiv.textContent = message;
+      msgDiv.classList.add('visible');
+      setTimeout(() => {
+        msgDiv.classList.remove('visible');
+        msgDiv.textContent = '';
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
